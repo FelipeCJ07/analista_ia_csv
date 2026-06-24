@@ -1,0 +1,10 @@
+# Dependências do Projeto 3 — Assistente Inteligente de Análise de CSV
+# Instale com:  pip install -r requirements.txt
+# Rode com:     streamlit run app.py
+
+streamlit>=1.40
+pandas>=2.0
+numpy>=1.24
+plotly>=5.20
+anthropic>=0.40
+python-dotenv>=1.0
